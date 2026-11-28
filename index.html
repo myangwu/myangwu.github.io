@@ -41,7 +41,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,350..700;1,350..700&amp;display=swap" rel="stylesheet">
 
   <!-- Style CSS -->
-  <link href="static/css/style.css?v=20261126f" rel="stylesheet">
+  <link href="static/css/style.css?v=20261128l" rel="stylesheet">
 
   <title>Mingyang Wu</title>
 </head>
@@ -50,29 +50,23 @@
   <div class="container-fluid">
     <div class="sec-wrapper home-wrapper" id="home">
       <div class="container-fluid">
-        <div class="row align-items-stretch">
+        <div class="profile-layout">
           <div class="picture">
-            <div class="col-sm-auto col-wrapper">
-              <img src="static/images/mingyang.png" alt="Mingyang Wu">
-            </div>
+            <img src="static/images/mingyang.png" width="4664" height="4664" alt="Mingyang Wu">
           </div>
-          <div class="col-sm col-wrapper">
-            <div class="description">
-              <h1 class="name">Mingyang Wu</h1>
-              <div class="interests" id="bio">
-                <p class="bio-text">
-                  Hi there! I am a Ph.D. student in Computer Science at <a href="https://engineering.tamu.edu/cse/index.html" target="_blank" rel="noopener noreferrer">Texas A&amp;M University</a>, advised by Prof. <a href="https://vztu.github.io/" target="_blank" rel="noopener noreferrer">Zhengzhong Tu</a>,
-                  with a primary focus on image/video generative modeling, evaluation, and distillation.
-                </p>
-              </div>
-              <div class="email-line">
-                <a href="https://scholar.google.com/citations?user=U6DXzkYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">G. Scholar</a> /
-                <a href="https://de.linkedin.com/in/mingyang-wu-606abb305" target="_blank" rel="noopener noreferrer">LinkedIn</a> /
-                Contact me: <a href="mailto:mingyang@tamu.edu">mingyang@tamu.edu</a>
-              </div>
-              <div class="seeking-line">
-                📢 I am actively seeking research internship opportunities in Generative AI.
-              </div>
+          <div class="description">
+            <h1 class="name">Mingyang Wu</h1>
+            <p class="bio-text" id="bio">
+              Hi there! I am a Ph.D. student in Computer Science at <a href="https://engineering.tamu.edu/cse/index.html" target="_blank" rel="noopener noreferrer">Texas A&amp;M University</a>, advised by Prof. <a href="https://vztu.github.io/" target="_blank" rel="noopener noreferrer">Zhengzhong Tu</a>,
+              with a primary focus on image/video generative modeling, evaluation, and distillation.
+            </p>
+            <div class="email-line">
+              <a href="https://scholar.google.com/citations?user=U6DXzkYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">G. Scholar</a> /
+              <a href="https://de.linkedin.com/in/mingyang-wu-606abb305" target="_blank" rel="noopener noreferrer">LinkedIn</a> /
+              Contact me: <a href="mailto:mingyang@tamu.edu">mingyang@tamu.edu</a>
+            </div>
+            <div class="seeking-line">
+              📢 I am actively seeking research internship opportunities in Generative AI.
             </div>
           </div>
         </div>
@@ -81,14 +75,10 @@
 
     <div class="sec-wrapper pub-wrapper" id="pub">
       <div class="container-fluid">
-        <div class="row">
-          <div class="col col-wrapper">
-            <div class="section-title has-divider">
-              <span>Publications</span>
-              <a href="#pub" class="pub-toggle" id="pub-toggle" role="button" aria-expanded="false">(All)</a>
-            </div>
-          </div>
-        </div>
+        <h2 class="section-title has-divider">
+          Publications
+          <a href="#pub" class="pub-toggle" id="pub-toggle" role="button" aria-expanded="false">(All)</a>
+        </h2>
 
         <div id="pub-selected">
           <div class="pub-topic" data-topic="video-generation">
@@ -386,67 +376,49 @@
       <div class="container-fluid">
         <h2 class="section-title has-divider" id="education-title">Education</h2>
         <div class="education-entry">
-          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="68" height="68" alt="">
+          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="56" height="56" alt="">
           <div>
             <h3 class="education-school">Texas A&amp;M University</h3>
             <p class="education-degree">Ph.D. student in Computer Science</p>
           </div>
-          <div class="education-meta">
-            <p><time datetime="2026-08">2026.08</time> - Present</p>
-            <p class="education-location">TX, U.S.</p>
-          </div>
+          <p class="education-date"><time datetime="2026-08">2026.08</time> – Present</p>
         </div>
         <div class="education-entry">
-          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="68" height="68" alt="">
+          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="56" height="56" alt="">
           <div>
             <h3 class="education-school">Texas A&amp;M University</h3>
             <p class="education-degree">Master in Computer Science</p>
           </div>
-          <div class="education-meta">
-            <p><time datetime="2024-08">2024.08</time> - <time datetime="2026-05">2026.05</time></p>
-            <p class="education-location">TX, U.S.</p>
-          </div>
+          <p class="education-date"><time datetime="2024-08">2024.08</time> – <time datetime="2026-05">2026.05</time></p>
         </div>
       </div>
     </section>
 
     <div class="sec-wrapper bio-wrapper" id="Services">
       <div class="container-fluid">
-        <div class="row">
-          <div class="col col-wrapper">
-            <div class="section-title has-divider">Community Services</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col col-wrapper content-pad">
-            <li>
-              Workshop Organizer: <a href="https://vidgen-bench-eval.github.io/" target="_blank" rel="noopener noreferrer">VGBE@CVPR2026</a>, <a href="https://embodied4arts.github.io/" target="_blank" rel="noopener noreferrer">Embodied4Arts@RSS2026</a>
-            </li>
-          </div>
-        </div>
+        <h2 class="section-title has-divider">Community Services</h2>
+        <ul class="homepage-list">
+          <li>
+            Workshop Organizer: <a href="https://vidgen-bench-eval.github.io/" target="_blank" rel="noopener noreferrer">VGBE@CVPR2026</a>, <a href="https://embodied4arts.github.io/" target="_blank" rel="noopener noreferrer">Embodied4Arts@RSS2026</a>
+          </li>
+        </ul>
       </div>
     </div>
 
     <div class="sec-wrapper bio-wrapper" id="awards">
       <div class="container-fluid">
-        <div class="row">
-          <div class="col col-wrapper">
-            <div class="section-title has-divider">Other</div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col col-wrapper content-pad">
-            <li>
-              1st place in NTIRE 2025 Challenge on <a href="https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/A_Li_NTIRE_2025_Challenge_on_Short-form_UGC_Video_Quality_Assessment_and_CVPRW_2025_paper.pdf" target="_blank" rel="noopener noreferrer">Short-form UGC Video Quality Assessment and Enhancement</a>
-            </li>
-            <li>
-              University Highest Honor Scholarship (10 awardees), 2024
-            </li>
-            <li>
-              National Scholarship, 2022
-            </li>
-          </div>
-        </div>
+        <h2 class="section-title has-divider">Other</h2>
+        <ul class="homepage-list">
+          <li>
+            1st place in NTIRE 2025 Challenge on <a href="https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/A_Li_NTIRE_2025_Challenge_on_Short-form_UGC_Video_Quality_Assessment_and_CVPRW_2025_paper.pdf" target="_blank" rel="noopener noreferrer">Short-form UGC Video Quality Assessment and Enhancement</a>
+          </li>
+          <li>
+            University Highest Honor Scholarship (10 awardees), 2024
+          </li>
+          <li>
+            National Scholarship, 2022
+          </li>
+        </ul>
       </div>
     </div>
 
@@ -459,7 +431,7 @@
 
     <script src="static/js/script.js?v=20261124"></script>
 
-    <footer class="text-center mt-5 mb-3" style="font-size: 0.9em; color: #888;">
+    <footer class="homepage-footer text-center">
       <div>
         <script type='text/javascript' id='mapmyvisitors'
           src='https://mapmyvisitors.com/map.js?cl=e0e0e0&w=300&t=n&d=WAIpFGO0BgdVSCWLa4vMqbDkhwZJZliLGBP1Eg17-U0&co=ffffff&cmo=999999&cmn=893b3b&ct=333333'></script>
