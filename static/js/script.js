@@ -6,3 +6,13 @@ $(function () {
     }
   })
 })
+
+document.querySelectorAll('.news-papers-toggle').forEach(function (toggle) {
+  var papers = document.getElementById(toggle.getAttribute('aria-controls'));
+
+  toggle.addEventListener('click', function () {
+    var expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    papers.hidden = expanded;
+  });
+});

@@ -41,7 +41,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,350..700;1,350..700&amp;display=swap" rel="stylesheet">
 
   <!-- Style CSS -->
-  <link href="static/css/style.css?v=20261218h" rel="stylesheet">
+  <link href="static/css/style.css?v=20261220l" rel="stylesheet">
 
   <title>Mingyang Wu</title>
 </head>
@@ -87,13 +87,17 @@
         <ul class="news-list" role="list">
           <li>
             <time datetime="2026-12">2026.12:</time>
-            <span>Five papers are accepted by ICLR 2027, thanks to all the collaborators!</span>
-            <!-- <span>Five papers,
-              <a href="https://ark1234.github.io/cv-arena/" target="_blank" rel="noopener noreferrer">CV-Arena</a>,
-              <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank" rel="noopener noreferrer">VEFX-Bench</a>,
-              <a href="https://mmhu-benchmark.github.io/" target="_blank" rel="noopener noreferrer">MMHU</a>
-              are accepted by ICLR 2027
-            </span> -->
+            <div>
+              <button class="news-papers-toggle" type="button" aria-expanded="false" aria-controls="news-iclr-2027">
+                Five papers <span class="news-papers-chevron" aria-hidden="true"></span>
+              </button>  are accepted by ICLR 2027, thanks to all the collaborators!
+              <ul class="news-papers" id="news-iclr-2027" hidden>
+                <li><a href="https://mts-bench.github.io/" target="_blank" rel="noopener noreferrer">Mind the Space: Benchmarking Spatial State Evolution in Video World Models</a></li>
+                <li><a href="https://ark1234.github.io/cv-arena/" target="_blank" rel="noopener noreferrer">CV-Arena: An Open Benchmark for Instructional Computer Vision Problem Solving with Human-AI Collaborative Preferences</a></li>
+                <li><a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank" rel="noopener noreferrer">VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects</a></li>
+                <li><a href="https://mmhu-benchmark.github.io/" target="_blank" rel="noopener noreferrer">MMHU: A Massive-Scale Multimodal Benchmark for Human Behavior Understanding in Autonomous Driving</a></li>
+              </ul>
+            </div>
           </li>
           <li>
             <time datetime="2026-10">2026.10:</time>
@@ -148,7 +152,7 @@
               </div>
             </div> -->
 
-            <div class="row align-items-center section-item">
+            <div class="row section-item">
 
               <!-- Paper ConsID-Gen-->
               <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
@@ -182,113 +186,9 @@
             </div>
           </div>
           <div class="pub-topic">
-            <h3 class="pub-topic-title">Visual Evaluation</h3>
-
-            <!-- <div class="row align-items-center section-item">
-              <div class="col-xs-12 col-md-9 ml-md-auto col-wrapper">
-                <div class="title">
-                  <a href="https://mts-bench.github.io/" target="_blank">
-                    Mind the Space: Benchmarking Spatial State Evolution in Video World Models
-                  </a>
-                </div>
-                <div class="authors">
-                  Xinyun Liu, <me>Mingyang Wu</me>, Yi Nian,
-                  <a href="https://reed-yang.github.io/">Siyuan Yang</a>,
-                  <a href="https://ark1234.github.io/">Fangzhou Lin</a>,
-                  <a href="https://vztu.github.io/">Zhengzhong Tu</a>
-                </div>
-                <div class="pub-links">
-                  <span class="venue"><strong>ICLR 2027</strong></span> ·
-                  <a href="https://mts-bench.github.io/" target="_blank">Project Page</a>
-                </div>
-              </div>
-            </div> -->
-
-            <div class="row align-items-center section-item">
-
-              <!-- Paper Pulse of Motion-->
-              <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-                <div class="figure">
-                  <a href="https://xiangbogaobarry.github.io/Pulse-of-Motion/" target="_blank"><img src="static/images/PulseOfMotion.jpg" alt="[Pulse of Motion]"></a>
-                </div>
-              </div>
-              <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-                <div class="title">
-                  <a href="https://xiangbogaobarry.github.io/Pulse-of-Motion/" target="_blank">
-                    The Pulse of Motion: Measuring Physical Frame Rate from Visual Dynamics
-                  </a>
-                </div>
-                <div class="authors">
-                  <a href="https://www.xiangbogao.com/">Xiangbo Gao</a>, <me>Mingyang Wu</me>, <a href="https://reed-yang.github.io/">Siyuan Yang</a>, <a href="https://jiongze-yu.github.io/">Jiongze Yu</a>, Pardis Taghavi, <a href="https://ark1234.github.io/">Fangzhou Lin</a>, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
-                </div>
-                <div class="pub-links">
-                  <span class="venue"><strong>WACV 2027</strong></span> ·
-                  <a href="https://xiangbogaobarry.github.io/Pulse-of-Motion/" target="_blank">Project Page</a> /
-                  <a href="https://arxiv.org/abs/2603.14375" target="_blank">Paper</a> /
-                  <a href="https://github.com/taco-group/Pulse-of-Motion" target="_blank">Code</a>
-                </div>
-              </div>
-
-            </div>
-
-            <div class="row align-items-center section-item">
-
-              <!-- Paper CV-Arena-->
-              <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-                <div class="figure">
-                  <a href="https://ark1234.github.io/cv-arena/" target="_blank"><img src="static/images/CV-Arena.jpg" alt="[CV-Arena]"></a>
-                </div>
-              </div>
-              <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-                <div class="title">
-                  <a href="https://ark1234.github.io/cv-arena/" target="_blank">
-                    CV-Arena: An Open Benchmark for Instructional Computer Vision Problem Solving with Human-AI Collaborative Preferences
-                  </a>
-                </div>
-                <div class="authors">
-                  <a href="https://ark1234.github.io/">Fangzhou Lin</a>, Peiran Li, Lingyu Xu, <a href="https://momofodr.github.io/">Wenjing Chen</a>, Qianwen Ge, <a href="https://shuoxing98.github.io/">Shuo Xing</a>, <me>Mingyang Wu</me>, <a href="https://www.xiangbogao.com/">Xiangbo Gao</a>, <a href="https://reed-yang.github.io/">Siyuan Yang</a>, Kazunori Yamada, Ziming Zhang, Haichong Zhang, Zhen Dong, <a href="https://faculty.ucmerced.edu/mhyang/">Ming-Hsuan Yang</a>, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
-                </div>
-                <div class="pub-links">
-                  <span class="venue"><strong>ICLR 2027</strong></span> ·
-                  <a href="https://ark1234.github.io/cv-arena/" target="_blank">Project Page</a> /
-                  <a href="https://arxiv.org/abs/2606.00931" target="_blank">Paper</a> /
-                  <a href="https://github.com/taco-group/CV-Arena" target="_blank">Code</a>
-                </div>
-              </div>
-
-            </div>
-
-            <div class="row align-items-center section-item">
-
-              <!-- Paper VEFX-Bench-->
-              <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-                <div class="figure">
-                  <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank"><img src="static/images/VEFX-Bench.jpg" alt="[VEFX-Bench]"></a>
-                </div>
-              </div>
-              <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-                <div class="title">
-                  <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank">
-                    VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects
-                  </a>
-                </div>
-                <div class="authors">
-                  <a href="https://www.xiangbogao.com/">Xiangbo Gao</a>, <a href="https://sicongjiang.com/">Sicong Jiang</a>, Bangya Liu, <a href="https://cxh42.github.io/">Xinghao Chen</a>, Minglai Yang, <a href="https://reed-yang.github.io/">Siyuan Yang</a>, <me>Mingyang Wu</me>, <a href="https://jiongze-yu.github.io/">Jiongze Yu</a>, <a href="https://scholar.google.com/citations?user=Xo4MWK0AAAAJ&hl=zh-CN">Qi Zheng</a>, Haozhi Wang, Jiayi Zhang, Jie Yang, Zihan Wang, Qing Yin, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
-                </div>
-                <div class="pub-links">
-                  <span class="venue"><strong>ICLR 2027</strong></span> ·
-                  <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank">Project Page</a> /
-                  <a href="https://arxiv.org/abs/2604.16272" target="_blank">Paper</a> /
-                  <a href="https://github.com/Visko-Platform/VEFX-Bench" target="_blank">Code</a>
-                </div>
-              </div>
-
-            </div>
-          </div>
-          <div class="pub-topic">
             <h3 class="pub-topic-title">Visual Enhancement</h3>
 
-            <div class="row align-items-center section-item">
+            <div class="row section-item">
 
               <!-- Paper 4KAgent-->
               <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
@@ -325,37 +225,36 @@
             </div>
           </div>
           <div class="pub-topic">
-            <h3 class="pub-topic-title">Embodied AI</h3>
+            <h3 class="pub-topic-title">Visual Evaluation &amp; Benchmark</h3>
 
-            <div class="row align-items-center section-item">
-
-              <!-- Paper VISTA-->
+            <div class="row section-item">
               <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
                 <div class="figure">
-                  <a href="https://arxiv.org/abs/2505.07868" target="_blank"><img src="static/images/VISTA.png" alt="[VISTA]"></a>
+                  <a href="https://mts-bench.github.io/" target="_blank" rel="noopener noreferrer"><img src="static/images/MTS-Bench.png" width="1470" height="714" alt="Mind the Space benchmark overview"></a>
                 </div>
               </div>
               <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
                 <div class="title">
-                  <a href="https://arxiv.org/abs/2505.07868" target="_blank">
-                    VISTA: Generative Visual Imagination for Vision-and-Language Navigation
+                  <a href="https://mts-bench.github.io/" target="_blank" rel="noopener noreferrer">
+                    Mind the Space: Benchmarking Spatial State Evolution in Video World Models
                   </a>
                 </div>
                 <div class="authors">
-                  <a href="https://huangyanjia.github.io/">Yanjia Huang</a>, <me>Mingyang Wu</me>, <a href="https://shadowiterator.github.io/">Renjie Li</a>, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
+                  Xinyun Liu, <me>Mingyang Wu</me>, Yi Nian,
+                  <a href="https://reed-yang.github.io/">Siyuan Yang</a>,
+                  <a href="https://ark1234.github.io/">Fangzhou Lin</a>,
+                  <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
                 </div>
                 <div class="pub-links">
-                  <span class="venue"><strong>ICRA 2026</strong></span> ·
-                  <a href="https://arxiv.org/abs/2505.07868" target="_blank">Paper</a>
+                  <span class="venue"><strong>ICLR 2027</strong></span> ·
+                  <a href="https://mts-bench.github.io/" target="_blank" rel="noopener noreferrer">Project Page</a> /
+                  <a href="https://github.com/XinyunLiu123/MTS-Bench" target="_blank" rel="noopener noreferrer">Code</a> /
+                  <a href="https://huggingface.co/datasets/Xinyun-Liu/MTS-Bench" target="_blank" rel="noopener noreferrer">Dataset</a>
                 </div>
               </div>
-
             </div>
-          </div>
-          <div class="pub-topic">
-            <h3 class="pub-topic-title">Autonomous Driving</h3>
 
-            <div class="row align-items-center section-item">
+            <div class="row section-item">
               <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
                 <div class="figure">
                   <a href="https://mmhu-benchmark.github.io/" target="_blank" rel="noopener noreferrer"><img src="static/images/MMHU.jpg" alt="MMHU benchmark overview"></a>
@@ -379,6 +278,94 @@
                 </div>
               </div>
             </div>
+
+            <div class="row section-item">
+
+              <!-- Paper Pulse of Motion-->
+              <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
+                <div class="figure">
+                  <a href="https://xiangbogaobarry.github.io/Pulse-of-Motion/" target="_blank"><img src="static/images/PulseOfMotion.jpg" alt="[Pulse of Motion]"></a>
+                </div>
+              </div>
+              <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
+                <div class="title">
+                  <a href="https://xiangbogaobarry.github.io/Pulse-of-Motion/" target="_blank">
+                    The Pulse of Motion: Measuring Physical Frame Rate from Visual Dynamics
+                  </a>
+                </div>
+                <div class="authors">
+                  <a href="https://www.xiangbogao.com/">Xiangbo Gao</a>, <me>Mingyang Wu</me>, <a href="https://reed-yang.github.io/">Siyuan Yang</a>, <a href="https://jiongze-yu.github.io/">Jiongze Yu</a>, Pardis Taghavi, <a href="https://ark1234.github.io/">Fangzhou Lin</a>, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
+                </div>
+                <div class="pub-links">
+                  <span class="venue"><strong>WACV 2027</strong></span> ·
+                  <a href="https://xiangbogaobarry.github.io/Pulse-of-Motion/" target="_blank">Project Page</a> /
+                  <a href="https://arxiv.org/abs/2603.14375" target="_blank">Paper</a> /
+                  <a href="https://github.com/taco-group/Pulse-of-Motion" target="_blank">Code</a>
+                </div>
+              </div>
+
+            </div>
+
+            <details class="pub-more">
+              <summary>
+                <span class="pub-more-closed">More publications</span>
+                <span class="pub-more-open">Show fewer publications</span>
+              </summary>
+
+              <div class="row section-item">
+
+                <!-- Paper CV-Arena-->
+                <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
+                  <div class="figure">
+                    <a href="https://ark1234.github.io/cv-arena/" target="_blank"><img src="static/images/CV-Arena.jpg" alt="[CV-Arena]"></a>
+                  </div>
+                </div>
+                <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
+                  <div class="title">
+                    <a href="https://ark1234.github.io/cv-arena/" target="_blank">
+                      CV-Arena: An Open Benchmark for Instructional Computer Vision Problem Solving with Human-AI Collaborative Preferences
+                    </a>
+                  </div>
+                  <div class="authors">
+                    <a href="https://ark1234.github.io/">Fangzhou Lin</a>, Peiran Li, Lingyu Xu, <a href="https://momofodr.github.io/">Wenjing Chen</a>, Qianwen Ge, <a href="https://shuoxing98.github.io/">Shuo Xing</a>, <me>Mingyang Wu</me>, <a href="https://www.xiangbogao.com/">Xiangbo Gao</a>, <a href="https://reed-yang.github.io/">Siyuan Yang</a>, Kazunori Yamada, Ziming Zhang, Haichong Zhang, Zhen Dong, <a href="https://faculty.ucmerced.edu/mhyang/">Ming-Hsuan Yang</a>, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
+                  </div>
+                  <div class="pub-links">
+                    <span class="venue"><strong>ICLR 2027</strong></span> ·
+                    <a href="https://ark1234.github.io/cv-arena/" target="_blank">Project Page</a> /
+                    <a href="https://arxiv.org/abs/2606.00931" target="_blank">Paper</a> /
+                    <a href="https://github.com/taco-group/CV-Arena" target="_blank">Code</a>
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="row section-item">
+
+                <!-- Paper VEFX-Bench-->
+                <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
+                  <div class="figure">
+                    <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank"><img src="static/images/VEFX-Bench.jpg" alt="[VEFX-Bench]"></a>
+                  </div>
+                </div>
+                <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
+                  <div class="title">
+                    <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank">
+                      VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects
+                    </a>
+                  </div>
+                  <div class="authors">
+                    <a href="https://www.xiangbogao.com/">Xiangbo Gao</a>, <a href="https://sicongjiang.com/">Sicong Jiang</a>, Bangya Liu, <a href="https://cxh42.github.io/">Xinghao Chen</a>, Minglai Yang, <a href="https://reed-yang.github.io/">Siyuan Yang</a>, <me>Mingyang Wu</me>, <a href="https://jiongze-yu.github.io/">Jiongze Yu</a>, <a href="https://scholar.google.com/citations?user=Xo4MWK0AAAAJ&hl=zh-CN">Qi Zheng</a>, Haozhi Wang, Jiayi Zhang, Jie Yang, Zihan Wang, Qing Yin, <a href="https://vztu.github.io/">Zhengzhong Tu</a><sup>†</sup>
+                  </div>
+                  <div class="pub-links">
+                    <span class="venue"><strong>ICLR 2027</strong></span> ·
+                    <a href="https://xiangbogaobarry.github.io/VEFX-Bench/" target="_blank">Project Page</a> /
+                    <a href="https://arxiv.org/abs/2604.16272" target="_blank">Paper</a> /
+                    <a href="https://github.com/Visko-Platform/VEFX-Bench" target="_blank">Code</a>
+                  </div>
+                </div>
+
+              </div>
+            </details>
           </div>
         </div>
       </div>
@@ -388,20 +375,18 @@
       <div class="container-fluid">
         <h2 class="section-title has-divider" id="education-title">Education</h2>
         <div class="education-entry">
-          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="56" height="56" alt="">
+          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="68" height="68" alt="">
           <div>
             <h3 class="education-school">Texas A&amp;M University</h3>
-            <p class="education-degree">Ph.D. student in Computer Science</p>
+            <div class="education-program">
+              <p class="education-degree">Ph.D. student in Computer Science</p>
+              <p class="education-date"><time datetime="2026-08">2026.08</time> – Present</p>
+            </div>
+            <div class="education-program">
+              <p class="education-degree">Master in Computer Science</p>
+              <p class="education-date"><time datetime="2024-08">2024.08</time> – <time datetime="2026-05">2026.05</time></p>
+            </div>
           </div>
-          <p class="education-date"><time datetime="2026-08">2026.08</time> – Present</p>
-        </div>
-        <div class="education-entry">
-          <img class="education-logo" src="static/images/Texas_A&amp;M_University.svg" width="56" height="56" alt="">
-          <div>
-            <h3 class="education-school">Texas A&amp;M University</h3>
-            <p class="education-degree">Master in Computer Science</p>
-          </div>
-          <p class="education-date"><time datetime="2024-08">2024.08</time> – <time datetime="2026-05">2026.05</time></p>
         </div>
       </div>
     </section>
@@ -441,7 +426,7 @@
     <script src="static/js/popper.min.js"></script>
     <script src="static/js/bootstrap.min.js"></script>
 
-    <script src="static/js/script.js?v=20261218a"></script>
+    <script src="static/js/script.js?v=20261220a"></script>
 
     <footer class="homepage-footer text-center">
       <div>
