@@ -16,7 +16,7 @@
   --page-gutter: clamp(1rem, 4vw, 1.75rem);
   --section-gap: clamp(3.25rem, 6vw, 4rem);
   --subsection-gap: clamp(2.125rem, 4vw, 2.75rem);
-  --item-gap: 1.75rem;
+  --item-gap: clamp(2rem, 4vw, 2.25rem);
   --detail-size: 0.875rem;
   --metadata-size: 0.8125rem;
   --entry-title-size: 0.9375rem;
@@ -271,7 +271,7 @@ nav {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
-  column-gap: 20px;
+  column-gap: 1.5rem;
   line-height: 1.55;
 }
 
@@ -283,7 +283,7 @@ nav {
 }
 
 .education-program + .education-program {
-  margin-top: 0.25rem;
+  margin-top: 0.125rem;
 }
 
 .education-logo {
@@ -315,10 +315,6 @@ nav {
 }
 
 @media (max-width: 575.98px) {
-  .education-entry {
-    column-gap: 14px;
-  }
-
   .education-logo {
     width: 56px;
   }
@@ -338,7 +334,7 @@ nav {
 
 .pub-wrapper .title {
   font-size: var(--entry-title-size);
-  line-height: 1.5;
+  line-height: 1.35;
 }
 
 .pub-wrapper .title a {
@@ -348,8 +344,8 @@ nav {
 .pub-wrapper .authors,
 .pub-links {
   font-size: var(--metadata-size);
-  line-height: 1.5;
-  margin-top: 0.5rem;
+  line-height: 1.35;
+  margin-top: 0.25rem;
 }
 
 .pub-links {
@@ -366,6 +362,13 @@ nav {
 
 .pub-links .venue {
   color: var(--text-color);
+}
+
+.pub-description {
+  margin: 0.375rem 0 0;
+  color: var(--secondary-text);
+  font-size: var(--detail-size);
+  line-height: 1.4;
 }
 
 .pub-wrapper .venue > strong {
